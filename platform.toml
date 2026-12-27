@@ -1,0 +1,13 @@
+[project]
+name = "telegram-bot"
+type = "worker"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "dotflow-io/telegram-bot"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
